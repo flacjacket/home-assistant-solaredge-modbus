@@ -1080,7 +1080,7 @@ class SolaredgeModbusCoordinator(DataUpdateCoordinator):
     @property
     def has_meter(self):
         """Return true if a meter is available."""
-        return self.read_meter1 or self.read_meter2 or self.read_meter3
+        return False
 
     @property
     def has_battery(self):
